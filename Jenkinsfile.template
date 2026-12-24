@@ -4,6 +4,9 @@ pipeline {
             label 'jenkins-agent-goes-here'
             }
       }
+    triggers {
+        poll SCM '*/5 * * * *'
+    }
     stages {
         stage('Build') {
             steps {
